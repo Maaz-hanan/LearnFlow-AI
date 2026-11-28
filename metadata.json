@@ -1,0 +1,6 @@
+{
+  "name": "LearnFlow AI",
+  "description": "AI-powered study companion that transforms uploaded study materials and topics into interactive flashcards, zoomable mind maps, quizzes, and guided tutoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
